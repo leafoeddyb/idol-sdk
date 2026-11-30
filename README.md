@@ -168,3 +168,17 @@ Idol builds on [TripoSplat](https://github.com/VAST-AI-Research/TripoSplat). It 
 VAE and [BiRefNet](https://github.com/ZhengPeng7/BiRefNet).
 
 **Made with ❤️ by [speridlabs.com](https://speridlabs.com)**
+
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Aggregate** | Cluster of domain entities treated as one unit |
+| **Repository** | Data access abstraction — Spring Data interface |
+| **DTO** | Data Transfer Object — shape for API I/O |
+| **Entity** | Persistent domain object (JPA `@Entity`) |
+| **Service** | Business logic layer |
+| **Controller** | HTTP endpoint handler |
+| **Persistence** | Database/storage concerns |
+| **Projection** | Optimized read model for specific queries |
